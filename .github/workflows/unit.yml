@@ -37,7 +37,7 @@ jobs:
         run: |
           echo "uv=$(sed -nE 's/^ENV UV_VERSION="([^"]+)"/\1/p' Dockerfile)" >> "$GITHUB_OUTPUT"
           echo "python=$(sed -nE 's/^FROM python:([0-9]+\.[0-9]+)\..*/\1/p' Dockerfile)" >> "$GITHUB_OUTPUT"
-      - uses: astral-sh/setup-uv@07a047e608db84b3d8c06cd9a7c7dcc9c355c18e # tag=v10.3.2
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # tag=v10.4.2
         with:
           version: ${{ steps.versions.outputs.uv }}
           python-version: ${{ steps.versions.outputs.python }}
